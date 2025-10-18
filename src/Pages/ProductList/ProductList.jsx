@@ -1,8 +1,8 @@
-import "./ProductList.css"
-import { data } from "../../result"
-import { AgGridReact } from "ag-grid-react"
-import "ag-grid-community/dist/styles/ag-grid.css"
-import "ag-grid-community/dist/styles/ag-theme-alpine.css"
+import "./ProductList.css";
+import { data } from "../../result";
+import { AgGridReact } from "ag-grid-react";
+import "ag-grid-community/dist/styles/ag-grid.css";
+import "ag-grid-community/dist/styles/ag-theme-alpine.css";
 
 const columns = [
   {
@@ -61,7 +61,7 @@ const columns = [
     sortable: true,
     floatingFilter: true,
   },
-]
+];
 
 function ProductList() {
   return (
@@ -78,7 +78,7 @@ function ProductList() {
         </div>
       </div>
     </div>
-  )
+  );
 }
 
-export default ProductList
+export default ProductList;

@@ -1,9 +1,11 @@
 .sidebar {
-  flex: 1;
+  flex: 1; /* small portion of width */
+  min-width: 200px; /* prevent collapse */
   position: sticky;
+  top: 0;
+  height: 100vh;
   background-color: rgb(245, 245, 245);
-  height: calc(100vh - 60px);
-  top: 60px;
+  overflow-y: auto;
 }
 
 .sidebarWrapper {
@@ -27,19 +29,40 @@
 }
 
 .sidebarListItem {
-  padding: 5px;
+  padding: 8px 12px;
   display: flex;
   align-items: center;
   cursor: pointer;
   border-radius: 8px;
+  transition: background-color 0.3s;
 }
 
 .sidebarListItem.active,
 .sidebarListItem:hover {
-  background-color: #D3F3C6;
+  background-color: #d3f3c6;
 }
 
 .sidebarIcon {
-  margin-right: 5px;
+  margin-right: 10px;
+  font-size: 20px !important;
+}
+
+.sidebarButton {
+  all: unset;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #555;
+  cursor: pointer;
+  border-radius: 8px;
+  padding: 0;
+}
+
+.sidebarButton:hover {
+  background-color: #d3f3c6;
+}
+
+.sidebarButtonIcon {
   font-size: 20px !important;
 }

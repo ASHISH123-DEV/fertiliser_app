@@ -1,6 +1,5 @@
-import React from "react"
-import "./Topbar.css"
-import { NotificationsNone,Settings,Language } from "@mui/icons-material"
+import "./Topbar.css";
+import { NotificationsNone, Settings, Language } from "@mui/icons-material";
 
 export default function Topbar() {
   return (
@@ -21,9 +20,13 @@ export default function Topbar() {
           <div className="topbarIconContainer">
             <Settings />
           </div>
-          <img src="https://cdn-icons-png.flaticon.com/512/147/147144.png" alt="test" className="topAvatar"/>
+          <img
+            src="https://cdn-icons-png.flaticon.com/512/147/147144.png"
+            alt="avatar"
+            className="topAvatar"
+          />
         </div>
       </div>
     </div>
-  )
+  );
 }
